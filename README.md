@@ -1,51 +1,172 @@
-My First Repository
+\# Flashcard App
 
-About the Project
 
-This repository contains my learning projects and practice exercises as I develop my software engineering skills.
 
-Technologies Used
+Flash Cards is a web application that helps users study and memorize information using digital flashcards.
 
-HTML
 
-CSS
 
-JavaScript
+Users can browse flashcard decks, review cards, and practice recalling information in an interactive learning experience.
 
-Git
 
-GitHub
+
+This project was created as part of my software development learning journey at TripleTen.
+
+
 
 Features
 
-Practice writing clean and organized code
 
-Learn web development fundamentals
 
-Use Git for version control
+Browse available flashcard decks
 
-Upload and manage projects on GitHub
+
+
+Navigate between flashcards
+
+
+
+Review questions and answers
+
+
+
+Display different card colors
+
+
+
+Navigate between pages using routing
+
+
+
+Responsive and user-friendly interface
+
+
+
+Technologies Used
+
+
+
+HTML5
+
+
+
+CSS3
+
+
+
+JavaScript
+
+
+
+Git
+
+
+
+GitHub
+
+
+
+Project Structure
+
+
+
+my-first-repo/
+
+├── index.html
+
+├── css/
+
+│   └── style.css
+
+├── assets/
+
+│   └── js/
+
+│       └── index.js
+
+├── README.md
+
+└── .gitignore
+
+
+
+
 
 Getting Started
 
-Clone this repository:
 
-git clone YOUR_REPOSITORY_URL
 
-Open the project folder.
+Installation
 
-Open index.html in your browser, if the project is a website.
+
+
+Clone the repository:
+
+
+
+git clone YOUR\_REPOSITORY\_URL
+
+
+
+Navigate to the project directory:
+
+
+
+cd my-first-repo
+
+
+
+Open the project in VS Code:
+
+
+
+code .
+
+
+
+Running the Project
+
+
+
+Open index.html using Live Server in VS Code.
+
+
+
+The application will open in your browser.
+
+
 
 What I Learned
 
-How to create and manage a Git repository
 
-How to use Git commands such as git add, git commit, and git push
 
-How to create and use a .gitignore file
+Working with JavaScript functions and arrays
 
-How to work with GitHub
+
+
+Manipulating the DOM
+
+
+
+Organizing code into reusable functions
+
+
+
+Using Git and GitHub for version control
+
+
+
+Creating and managing project files
+
+
+
+Implementing navigation and interactive features
+
+
 
 Author
 
+
+
 Sam Rai
+
