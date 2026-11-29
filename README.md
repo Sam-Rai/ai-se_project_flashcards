@@ -14,7 +14,7 @@ This project was created as part of my software development learning journey at 
 
 
 
-Live Site: https://sam-rai.github.io/ai-se\_project\_flashcards/
+Live Site:https://sam-rai.github.io/ai-se\_project\_flashcards/
 
 
 
