@@ -1,4 +1,4 @@
-\# Flashcard App
+**# Flashcard Ap**p
 
 
 
@@ -14,59 +14,63 @@ This project was created as part of my software development learning journey at 
 
 
 
-Features
+Live Site: https://sam-rai.github.io/ai-se\_project\_flashcards/
 
 
 
-Browse available flashcard decks
+**Features**
 
 
 
-Navigate between flashcards
+* Browse available flashcard decks
 
 
 
-Review questions and answers
+* Navigate between flashcards
 
 
 
-Display different card colors
+* Review questions and answers
 
 
 
-Navigate between pages using routing
+* Display different card colors
 
 
 
-Responsive and user-friendly interface
+* Navigate between pages using routing
 
 
 
-Technologies Used
+* Responsive and user-friendly interface
 
 
 
-HTML5
+**Technologies Used**
 
 
 
-CSS3
+* HTML5
 
 
 
-JavaScript
+* CSS3
 
 
 
-Git
+* JavaScript
 
 
 
-GitHub
+* Git
 
 
 
-Project Structure
+* GitHub
+
+
+
+**Project Structure**
 
 
 
@@ -126,11 +130,11 @@ my-first-repo/
 
 
 
-Getting Started
+**Getting Started**
 
 
 
-Installation
+**Installatio**n
 
 
 
@@ -138,7 +142,7 @@ Clone the repository:
 
 
 
-git clone YOUR\_REPOSITORY\_URL
+&#x09;git clone YOUR\_REPOSITORY\_URL
 
 
 
@@ -146,7 +150,7 @@ Navigate to the project directory:
 
 
 
-cd my-first-repo
+&#x09;cd my-first-repo
 
 
 
@@ -154,11 +158,11 @@ Open the project in VS Code:
 
 
 
-code .
+&#x09;code .
 
 
 
-Running the Project
+**Running the Project**
 
 
 
@@ -170,35 +174,35 @@ The application will open in your browser.
 
 
 
-What I Learned
+**What I Learned**
 
 
 
-Working with JavaScript functions and arrays
+* Working with JavaScript functions and arrays
 
 
 
-Manipulating the DOM
+* Manipulating the DOM
 
 
 
-Organizing code into reusable functions
+* Organizing code into reusable functions
 
 
 
-Using Git and GitHub for version control
+* Using Git and GitHub for version control
 
 
 
-Creating and managing project files
+* Creating and managing project files
 
 
 
-Implementing navigation and interactive features
+* Implementing navigation and interactive features
 
 
 
-Author
+**Author**
 
 
 
