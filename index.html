@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flash-Card </title>
+    <meta name="author" content="Sam Rai">
+    <meta name="keywords" content="flashcard, learning, study, education">
+    <meta name="description" content="A simple flashcard application to help with learning and memorization.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Isometra&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+
+    <link rel="stylesheet" href="./assets/vendor/normalize.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/carousel.css">
+
+</head>
+<body class="page">
+    <header class="header">
+        <h1 class="header__title">
+            <a href="#home" class="header__link">Flash Cards</a>
+        </h1>
+        <nav class="nav">
+            <ul class="nav__links">
+                <li><a href="#home" class="nav__link">My Decks</a></li>
+                <li><a href="#about" class="nav__link">About</a></li>              
+            </ul>
+        </nav>
+    </header>
+    <main class="page__main-content">
+        
+        <section id="home" class="decks">
+            <h2 class="decks__title">My Decks</h2>
+            <div class="wrapping-row">
+                <ul class="decks__list wrapping-row__display-contents"></ul>
+                    <template id="deck-template">                       
+                        <li class="deck deck_color_green">
+                            <h3 class="deck__title">HTML Basics</h3>
+                            <a class="deck__link" href="#"></a>
+                            
+                            <div class="deck__row">
+                                <p class="deck__count">5 cards</p>
+                                <button class="deck__delete-btn" type="button"></button>
+                            </div>
+                        </li>                  
+                    </template>  
+                       
+                <button class="decks__new-deck-btn" type="button">+ New Deck</button>
+            </div>
+        </section>
+
+        <section id="carousel" class="carousel">
+            <h2 class="carousel__title">HTML Basics &middot; 1 of 5</h2>
+            
+            <div class="carousel__row">
+                
+                <button
+                    class="carousel__btn carousel__btn_type_left carousel__btn_disabled"
+                    type="button"
+                    aria-label="Go to previous card in deck"
+                    disabled>
+                    
+                </button>
+
+                <div class="carousel__card">
+                    <p class="carousel__card-text">&lt;body&gt;&lt;/body&gt;</p>
+                </div>
+
+                <button
+                    class="carousel__btn carousel__btn_type_right"
+                    type="button"
+                    aria-label="Go to next card in deck"
+                ></button>
+                
+            </div>
+
+                 <button
+                    class="carousel__btn carousel__btn_type_flip"
+                    type="button"
+                    aria-label="Flip card"
+                ></button>
+        </section>
+
+        <section id="not-found" class="not-found">
+            <h2 class="not-found__status-code">404</h2>
+            <p class="not-found__text">Sorry, nothing found!</p>           
+        </section>
+        
+    </main>
+    <footer class="footer">
+        <p class="footer__text">&copy;2026 Sam Rai</p>
+    </footer>
+    <script type="module" src="./assets/js/index.js"></script>
+</body>
+</html>
