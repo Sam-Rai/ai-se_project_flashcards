@@ -72,21 +72,55 @@ Project Structure
 
 my-first-repo/
 
-├── index.html
-
-├── css/
-
-│   └── style.css
-
 ├── assets/
+
+│   └── css/
+
+│       └── carousel.css
+
+│       └── style.css
+
+│   └── images/
+
+│       └── delete.svg
+
+│       └── flip.svg
+
+│       └── left.svg
+
+│       └── right.svg
 
 │   └── js/
 
 │       └── index.js
 
+│       └── carousel.js
+
+│       └── decks.js
+
+│       └── colors.js
+
+│   └── vendor
+
+├── vendor/
+
+│       └── normalize.css
+
+│  
+
+├── .prettierignore
+
+├── favicon.ico
+
+├── index.html
+
 ├── README.md
 
 └── .gitignore
+
+
+
+
 
 
 
