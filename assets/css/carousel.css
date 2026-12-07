@@ -1,6 +1,3 @@
-.page__main-content_location_carousel {
-  margin-top: 106px;
-}
 
 .carousel {
     display: flex;
@@ -105,8 +102,6 @@
     opacity: 20%;
     cursor: default;
 }
-
-
 
 .carousel__card_color_green{
     background-color: #64d583;
