@@ -34,7 +34,7 @@
     <main class="page__main-content">
         
         <section id="home" class="gallery">
-            <h2 class="gallery__title">My gallery</h2>
+            <h2 class="gallery__title">My Decks</h2>
             <div class="wrapping-row">
                 <ul class="gallery__list wrapping-row__display-contents"></ul>
                     <template id="deck-template">                       
@@ -48,8 +48,36 @@
                             </div>
                         </li>                  
                     </template>  
+
+                    <template id="card-template">                       
+                        <li class="card">
+                            <h3 class="card__title"></h3>
+                            
+                            <div class="card__row">
+                                <button 
+                                class="card__edit-btn" type="button" aria-label="Edit flashcard"></button>
+                            </div>
+                        </li>                  
+                    </template>
                        
                 <button class="gallery__new-card-btn" type="button">+ New Deck</button>
+            </div>
+        </section>
+
+        <section id="deck-view" class="gallery">
+             <div class="gallery__header">
+                <h2 class="gallery__title"></h2>
+                <button class="gallery__practice-btn" type="button">
+                    Practice
+                </button>
+             </div> 
+                
+            <div class="wrapping-row">
+                <ul class="gallery__list wrapping-row__display-contents"></ul>
+
+                <button class="gallery__new-card-btn" type="button">
+                    + New Card
+                </button>
             </div>
         </section>
 
