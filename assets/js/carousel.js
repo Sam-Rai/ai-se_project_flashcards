@@ -16,7 +16,7 @@ function renderCarouselView(deck) {
   const selectedDeckTitleEl = carouselEl.querySelector(".carousel__title");
   const cardEl = carouselEl.querySelector(".carousel__card");
   const cardTextEl = carouselEl.querySelector(".carousel__card-text");
-  const flipBtn = carouselEl.querySelector(".carousel__btn_type_flip");
+  const flipBtn = carouselEl.querySelector(".card__btn_type_flip");
   
   // set the deck color to match the selected deck
   removeColorClasses(cardEl);

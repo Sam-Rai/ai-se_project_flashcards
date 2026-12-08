@@ -44,18 +44,26 @@
                             
                             <div class="card__row">
                                 <p class="card__count">5 cards</p>
-                                <button class="card__delete-btn" type="button"></button>
+                                <button class="card__btn card__btn_type_delete" type="button"></button>
                             </div>
                         </li>                  
                     </template>  
 
                     <template id="card-template">                       
-                        <li class="card">
+                        <li class="card card_type_flashcard">
                             <h3 class="card__title"></h3>
                             
                             <div class="card__row">
                                 <button 
-                                class="card__edit-btn" type="button" aria-label="Edit flashcard"></button>
+                                    class="card__edit-btn" 
+                                    type="button" 
+                                    aria-label="Edit flashcard"
+                                ></button>
+                                <button
+                                    class="card__btn card__btn_type_delete"
+                                    type="button"
+                                    aria-label="Delete flashcard"
+                                ></button>
                             </div>
                         </li>                  
                     </template>
@@ -107,7 +115,7 @@
             </div>
 
                  <button
-                    class="carousel__btn carousel__btn_type_flip"
+                    class="card__btn card__btn_type_flip"
                     type="button"
                     aria-label="Flip card"
                 ></button>
