@@ -1,4 +1,4 @@
-import {decks, getDeckByID} from "./decks.js";
+import {gallery, getDeckByID} from "./gallery.js";
 import { hexToString, removeColorClasses } from "./colors.js";
 import { renderCarouselView } from "./carousel.js";
 
@@ -9,7 +9,7 @@ const notFoundSection = document.querySelector("#not-found");
 const mainContentEl = document.querySelector(".page__main-content");
 
 const deckTemplateEl = document.querySelector("#deck-template");
-const deckListEl = document.querySelector(".decks__list");
+const deckListEl = document.querySelector(".gallery__list");
 
 function renderHomeView(){
     homeSection.style.display = "block";
@@ -25,9 +25,9 @@ function renderHomeView(){
 
         removeColorClasses(cloneEl);
         //clone the deck template and fill in the data from the item object
-        const deckTitleEl = cloneEl.querySelector(".deck__title");
-        const deckCountEl = cloneEl.querySelector(".deck__count");
-        const deckLinkEl = cloneEl.querySelector(".deck__link");
+        const deckTitleEl = cloneEl.querySelector(".card__title");
+        const deckCountEl = cloneEl.querySelector(".card__count");
+        const deckLinkEl = cloneEl.querySelector(".card__link");
 
         deckLinkEl.href = `#carousel/${item.id}`;
 
@@ -38,10 +38,10 @@ function renderHomeView(){
         //apply the deck color to the deck element
         // cloneEl.style.backgroundColor = item.color;
         const colorName = hexToString(item.color);
-        cloneEl.classList.add(`deck_color_${colorName}`);
+        cloneEl.classList.add(`card_color_${colorName}`);
 
         //make delete button work
-        const deleteBtnEl = cloneEl.querySelector(".deck__delete-btn");
+        const deleteBtnEl = cloneEl.querySelector(".card__delete-btn");
         // console.log("Delete button element:", deleteBtnEl);
         deleteBtnEl.addEventListener("click", function(){
           
@@ -56,7 +56,7 @@ function renderHomeView(){
         deckListEl.prepend(deckEl);
     }
 
-    decks.forEach(renderDeckEl);
+    gallery.forEach(renderDeckEl);
 }
 
 /*

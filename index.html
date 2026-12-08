@@ -33,23 +33,23 @@
     </header>
     <main class="page__main-content">
         
-        <section id="home" class="decks">
-            <h2 class="decks__title">My Decks</h2>
+        <section id="home" class="gallery">
+            <h2 class="gallery__title">My gallery</h2>
             <div class="wrapping-row">
-                <ul class="decks__list wrapping-row__display-contents"></ul>
+                <ul class="gallery__list wrapping-row__display-contents"></ul>
                     <template id="deck-template">                       
-                        <li class="deck deck_color_green">
-                            <h3 class="deck__title">HTML Basics</h3>
-                            <a class="deck__link" href="#"></a>
+                        <li class="card card_type_deck card_color_green">
+                            <h3 class="card__title">HTML Basics</h3>
+                            <a class="card__link" href="#"></a>
                             
-                            <div class="deck__row">
-                                <p class="deck__count">5 cards</p>
-                                <button class="deck__delete-btn" type="button"></button>
+                            <div class="card__row">
+                                <p class="card__count">5 cards</p>
+                                <button class="card__delete-btn" type="button"></button>
                             </div>
                         </li>                  
                     </template>  
                        
-                <button class="decks__new-deck-btn" type="button">+ New Deck</button>
+                <button class="gallery__new-card-btn" type="button">+ New Deck</button>
             </div>
         </section>
 
@@ -66,7 +66,7 @@
                     
                 </button>
 
-                <div class="carousel__card">
+                <div class="card carousel__card">
                     <p class="carousel__card-text">&lt;body&gt;&lt;/body&gt;</p>
                 </div>
 
