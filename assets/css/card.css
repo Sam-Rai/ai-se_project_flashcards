@@ -13,13 +13,17 @@
     display: flex;
     box-sizing: border-box;
     border-radius: 20px;
+    box-shadow:
+    0px 2px 8px 0px #0000001a,
+    -1px 2px 2px 0px #ffffffb2 inset,
+    1px -1px 2px 0px #00000040 inset;
 }
 
 .card_type_deck{
     flex-direction: column;
     justify-content: space-between;
-    width: 325px;   
-    height: 205px;
+    width: 100%;
+    aspect-ratio: 65 / 41;
     /* background-color: #64d583; */
     gap: 20px;
     padding: 10px;
@@ -27,11 +31,24 @@
 }
 
 .card_type_flashcard {
+    position: relative;
     flex-direction: column;
     justify-content: space-between;
-    width: 325px;
-    height: 205px;
+    width: 100%;
+    aspect-ratio: 65 / 41;
     padding: 10px;
+}
+
+.card_type_flashcard .card__title{
+    margin: 0 0 56px;
+}
+
+.card_type_flashcard .card__row{
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    left: 10px;
+    width: auto;
 }
 
 .card__title{
@@ -50,7 +67,7 @@
 .card__row{
     display: flex;
     justify-content: space-between;
-    align-items: baseline;
+    align-items: center;
     width: 100%;
 }
 
@@ -68,7 +85,7 @@
     background-position: center;
     background-size: 24px 24px;
     background-color: transparent;
-    z-index: 2;
+    z-index: 1;
     padding: 0;
     border: none;
     cursor: pointer;
@@ -79,8 +96,24 @@
     background-image: url('../images/delete.svg');
 }
 
-.card__btn_type_flip{
+.card__flip-btn{
+    display: block;
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border: none;
     background-image: url('../images/flip.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 24px 24px;
+    background-color: transparent;
+    cursor: pointer;
+    opacity: 50%;
+}
+
+.card__flip-btn:hover{
+    opacity: 100%;
 }
 
 .card__btn:hover{
@@ -109,4 +142,21 @@
 
 .card_color_purple{
     background-color: #aa8ef0;
+}
+
+@media (max-width: 480px){
+    .card_type_flashcard .card__title{
+        margin: 0 0 56px;
+        font-size: 20px;
+        line-height: 1.25;
+        padding-right: 0;
+    }
+
+    .card_type_flashcard .card__row{
+        position: absolute;
+        right: 10px;
+        bottom: 10px;
+        left: 10px;
+        width: auto;
+    }
 }

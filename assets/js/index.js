@@ -8,12 +8,34 @@ const deckSection = document.querySelector("#deck-view");
 const carouselSection = document.querySelector("#carousel");
 const notFoundSection = document.querySelector("#not-found");
 
+//universal function to show one section and hide the others
+function showSection(section, displayType = "block") {
+    homeSection.style.display = "none";
+    deckSection.style.display = "none";
+    carouselSection.style.display = "none";
+    notFoundSection.style.display = "none";
+
+    section.style.display = displayType;
+}
+
 const mainContentEl = document.querySelector(".page__main-content");
+const pageEl = document.querySelector(".page");
 
 const deckTemplateEl = document.querySelector("#deck-template");
-const deckListEl = document.querySelector(".gallery__list");
+const deckListEl = homeSection.querySelector(".gallery__list");
 const practiceButtonEl = deckSection.querySelector(".gallery__practice-btn");
+const confirmDialogEl = document.querySelector(".confirm-dialog");
 let currentDeck = null;
+let deckPendingDeletion = null;
+
+confirmDialogEl.addEventListener("close", () => {
+    const deck = deckPendingDeletion;
+    deckPendingDeletion = null;
+
+    if (confirmDialogEl.returnValue === "confirm" && deck !== null) {
+        deck.element.remove();
+    }
+});
 
 practiceButtonEl.addEventListener("click", () => {
     if (currentDeck !== null) {
@@ -22,12 +44,10 @@ practiceButtonEl.addEventListener("click", () => {
 });
 
 function renderHomeView(){
-    homeSection.style.display = "block";
-    deckSection.style.display = "none";
-    carouselSection.style.display = "none";
-    notFoundSection.style.display = "none";
+    showSection(homeSection);
 
     mainContentEl.classList.remove("page__main-content_location_carousel");
+    pageEl.classList.remove("page_no-mobile-bar");
 
     deckListEl.innerHTML="";
 
@@ -54,12 +74,11 @@ function renderHomeView(){
 
         //make delete button work
         const deleteBtnEl = cloneEl.querySelector(".card__btn_type_delete");
-        // console.log("Delete button element:", deleteBtnEl);
         deleteBtnEl.addEventListener("click", function(){
-          
-            cloneEl.remove();
-            // console.log("Delete button clicked for deck:", item.name);
-            });
+            confirmDialogEl.returnValue = "";
+            deckPendingDeletion = { id: item.id, element: cloneEl };
+            confirmDialogEl.showModal();
+        });
         return cloneEl;     
     }
 
@@ -75,12 +94,10 @@ function renderHomeView(){
 *not found function
 */
 function renderNotFoundview(){
-    homeSection.style.display = "none";
-    deckSection.style.display = "none";
-    carouselSection.style.display = "none";
-    notFoundSection.style.display = "flex";
+    showSection(notFoundSection,"flex");
 
     mainContentEl.classList.remove("page__main-content_location_carousel");
+    pageEl.classList.add("page_no-mobile-bar");
 }
 
 /**
@@ -98,10 +115,8 @@ function router(){
         const deck = getDeckByID(deckId);
 
         if (deck){
-            homeSection.style.display = "none";
-            deckSection.style.display = "none";
-            carouselSection.style.display = "flex";
-            notFoundSection.style.display = "none";
+            showSection(carouselSection, "flex");
+            pageEl.classList.add("page_no-mobile-bar");
 
             mainContentEl.classList.add("page__main-content_location_carousel");
 
@@ -124,6 +139,9 @@ function router(){
 
         if (deck){
             currentDeck = deck;
+            showSection(deckSection);
+            
+            pageEl.classList.remove("page_no-mobile-bar");
             renderDeckView(deck);
         } else {
             renderNotFoundview();
@@ -132,6 +150,14 @@ function router(){
         renderNotFoundview();
     }
 }
+
+document.querySelectorAll('a[href="#home"]').forEach((homeLinkEl) => {
+    homeLinkEl.addEventListener("click", () => {
+        if (window.location.hash === "#home") {
+            renderHomeView();
+        }
+    });
+});
 
 window.addEventListener("DOMContentLoaded", router);
 window.addEventListener("hashchange", router);

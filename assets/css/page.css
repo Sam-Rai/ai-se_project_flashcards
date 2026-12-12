@@ -24,3 +24,36 @@
 .page__main-content_location_carousel {
   margin-top: 106px;
 }
+
+@media (max-width: 768px){
+    .page{
+        padding: 20px 24px 24px;
+    }
+
+    .page__main-content{
+        margin-top: 40px;
+    }
+
+    .page__main-content_location_carousel{
+        margin-top: 64px;
+    }
+}
+
+@media (max-width: 480px){
+    .page{
+        padding: 16px 16px 20px;
+    }
+
+    .page__main-content{
+        margin-top: 32px;
+        padding-bottom: 136px;
+    }
+
+    .page__main-content_location_carousel{
+        margin-top: 48px;
+    }
+
+    .page_no-mobile-bar .page__main-content{
+        padding-bottom: 0;
+    }
+}

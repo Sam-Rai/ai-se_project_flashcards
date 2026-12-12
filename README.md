@@ -1,210 +1,37 @@
-**# Flashcard Ap**p
+Flash Cards
 
+Project Description
 
-
-Flash Cards is a web application that helps users study and memorize information using digital flashcards.
-
-
-
-Users can browse flashcard decks, review cards, and practice recalling information in an interactive learning experience.
-
-
-
-This project was created as part of my software development learning journey at TripleTen.
-
-
+Flash Cards is a web application that allows users to organize and review information using flash cards. The project is built with HTML, CSS, and JavaScript.
 
 Live Site:https://sam-rai.github.io/ai-se\_project\_flashcards/
 
+Features
 
+Home View: Browse available flash card decks.
 
-**Features**
+Open Deck View: Open a deck to view all the cards it contains.
 
+Confirmation Modal: Display a confirmation dialog before deleting a card, helping prevent accidental deletion.
 
+Carousel View: Navigate through cards using previous and next buttons.
 
-* Browse available flashcard decks
+Responsive Design: The application adapts to different screen sizes, including desktop, tablet, and mobile devices.
 
+Technologies Used
 
+HTML5
 
-* Navigate between flashcards
+CSS3
 
+JavaScript
 
+DOM Manipulation
 
-* Review questions and answers
+Responsive CSS Layouts
 
+Project Goals
 
+This project demonstrates frontend development skills, including DOM manipulation, event handling, reusable JavaScript functions, CSS styling, responsive design, and interactive user interfaces.
 
-* Display different card colors
-
-
-
-* Navigate between pages using routing
-
-
-
-* Responsive and user-friendly interface
-
-
-
-**Technologies Used**
-
-
-
-* HTML5
-
-
-
-* CSS3
-
-
-
-* JavaScript
-
-
-
-* Git
-
-
-
-* GitHub
-
-
-
-**Project Structure**
-
-
-
-my-first-repo/
-
-├── assets/
-
-│   └── css/
-
-│       └── carousel.css
-
-│       └── style.css
-
-│   └── images/
-
-│       └── delete.svg
-
-│       └── flip.svg
-
-│       └── left.svg
-
-│       └── right.svg
-
-│   └── js/
-
-│       └── index.js
-
-│       └── carousel.js
-
-│       └── decks.js
-
-│       └── colors.js
-
-│   └── vendor
-
-├── vendor/
-
-│       └── normalize.css
-
-│  
-
-├── .prettierignore
-
-├── favicon.ico
-
-├── index.html
-
-├── README.md
-
-└── .gitignore
-
-
-
-
-
-
-
-
-
-**Getting Started**
-
-
-
-**Installatio**n
-
-
-
-Clone the repository:
-
-
-
-&#x09;git clone YOUR\_REPOSITORY\_URL
-
-
-
-Navigate to the project directory:
-
-
-
-&#x09;cd my-first-repo
-
-
-
-Open the project in VS Code:
-
-
-
-&#x09;code .
-
-
-
-**Running the Project**
-
-
-
-Open index.html using Live Server in VS Code.
-
-
-
-The application will open in your browser.
-
-
-
-**What I Learned**
-
-
-
-* Working with JavaScript functions and arrays
-
-
-
-* Manipulating the DOM
-
-
-
-* Organizing code into reusable functions
-
-
-
-* Using Git and GitHub for version control
-
-
-
-* Creating and managing project files
-
-
-
-* Implementing navigation and interactive features
-
-
-
-**Author**
-
-
-
-Sam Rai
-
+My_FlashCards_Video_Link:  https://drive.google.com/file/d/1NXyiDUUol3ZxrsZki5gR3EmlD8LFIBJp/view?usp=sharing

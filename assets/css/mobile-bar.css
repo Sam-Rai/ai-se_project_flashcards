@@ -1,0 +1,145 @@
+.mobile-bar{
+    display: contents;
+}
+
+@media (max-width: 480px){
+    .page::after{
+        content: "";
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 8;
+        height: 220px;
+        background: linear-gradient(
+            to top,
+           rgba(255, 255, 255, 1) 0%,
+            rgba(255, 255, 255, 1) 38%,
+            rgba(255, 255, 255, 0.96) 55%,
+            rgba(255, 255, 255, 0.78) 64%,
+            rgba(255, 255, 255, 0.48) 78%,
+            rgba(255, 255, 255, 0.18) 92%,
+            rgba(255, 255, 255, 0) 100%
+        );
+       -webkit-mask-image: linear-gradient(
+            to top,
+            black 0%,
+            rgba(0, 0, 0, 1) 15%,
+            rgba(0, 0, 0, 0.95) 40%,
+            rgba(0, 0, 0, 0.90) 50%,
+            rgba(0, 0, 0, 0.85) 58%,
+            rgba(0, 0, 0, 0.7) 65%,
+            rgba(0, 0, 0, 0.5) 70%,
+            transparent 100%
+        );
+
+        mask-image: linear-gradient(
+            to top,
+            black 0%,
+            rgba(0, 0, 0, 1) 15%,
+            rgba(0, 0, 0, 0.95) 40%,
+            rgba(0, 0, 0, 0.90) 50%,
+            rgba(0, 0, 0, 0.85) 58%,
+            rgba(0, 0, 0, 0.75) 65%,
+            rgba(0, 0, 0, 0.5) 70%,
+            transparent 100%
+        );
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        pointer-events: none;
+    }
+
+    .page_no-mobile-bar::after{
+        display: none;
+    }
+
+    .mobile-bar{
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 13;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        height: 136px;
+        padding: 16px 16px 72px;
+        box-sizing: border-box;
+        pointer-events: none;
+    }
+
+    .gallery__new-card-btn,
+    .gallery__practice-btn{
+        position: relative;
+        z-index: 11;
+        height: 48px;
+        align-items: center;
+        justify-content: center;
+        padding: 0 16px;
+        border-radius: 12px;
+        aspect-ratio: auto;
+        pointer-events: auto;
+    }
+
+    #home .gallery__new-card-btn{
+        position: fixed;
+        right: 16px;
+        bottom: 72px;
+        left: 16px;
+        width: auto;
+        max-width: none;
+        background-color: #1a1a1a;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 700;
+    }
+
+    .gallery__practice-btn{
+        display: flex;
+        position: fixed;
+        right: 16px;
+        bottom: 72px;
+        z-index: 11;
+        width: calc(50% - 24px);
+        background-color: #1a1a1a;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 700;
+    }
+
+    .gallery__new-card-btn_location_deck-view{
+        position: fixed;
+        left: 16px;
+        bottom: 72px;
+        z-index: 11;
+        width: calc(50% - 24px);
+        max-width: none;
+        height: 48px;
+        background-color: #d9d9d9;
+        color: #1a1a1a;
+        font-size: 16px;
+        font-weight: 700;
+    }
+
+    .footer{
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 12;
+        box-sizing: border-box;
+        height: 48px;
+        margin: 0;
+        padding: 14px 16px;
+        background-color: rgba(255, 255, 255, 0.96);
+        backdrop-filter: blur(6px);
+    }
+
+    .footer__text{
+        margin: 0;
+    }
+
+    .page_no-mobile-bar .footer{
+        position: static;
+    }
+}
