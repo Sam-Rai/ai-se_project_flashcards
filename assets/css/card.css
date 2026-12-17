@@ -144,6 +144,10 @@
     background-color: #aa8ef0;
 }
 
+.card_color_white{
+    background-color: #ffffff;
+}
+
 @media (max-width: 480px){
     .card_type_flashcard .card__title{
         margin: 0 0 56px;

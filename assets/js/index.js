@@ -7,6 +7,7 @@ const homeSection = document.querySelector("#home");
 const deckSection = document.querySelector("#deck-view");
 const carouselSection = document.querySelector("#carousel");
 const notFoundSection = document.querySelector("#not-found");
+const newDeckSection = document.querySelector("#new-deck-view");
 
 //universal function to show one section and hide the others
 function showSection(section, displayType = "block") {
@@ -14,6 +15,7 @@ function showSection(section, displayType = "block") {
     deckSection.style.display = "none";
     carouselSection.style.display = "none";
     notFoundSection.style.display = "none";
+    newDeckSection.style.display = "none";
 
     section.style.display = displayType;
 }
@@ -90,6 +92,13 @@ function renderHomeView(){
     gallery.forEach(renderDeckEl);
 }
 
+function renderNewDeckView(){
+    showSection(newDeckSection);
+
+    mainContentEl.classList.remove("page__main-content_location_carousel");
+    pageEl.classList.remove("page_no-mobile-bar");
+}
+
 /*
 *not found function
 */
@@ -109,7 +118,9 @@ function router(){
 
     if(hash === "home" || hash === ""){
         renderHomeView();
-
+    } else if (hash === "new-deck-view"){
+        renderNewDeckView();
+    
     } else if (hash.startsWith("carousel/")){
         const deckId = hash.split("/")[1];
         const deck = getDeckByID(deckId);
@@ -157,6 +168,10 @@ document.querySelectorAll('a[href="#home"]').forEach((homeLinkEl) => {
             renderHomeView();
         }
     });
+});
+
+document.querySelector("#home .gallery__new-card-btn").addEventListener("click", () => {
+    window.location.hash = "#new-deck-view";
 });
 
 window.addEventListener("DOMContentLoaded", router);

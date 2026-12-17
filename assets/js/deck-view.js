@@ -1,4 +1,4 @@
-import { hexToString } from "./colors.js";
+import { hexToString, removeColorClasses } from "./colors.js";
 
 const homeSection = document.querySelector("#home");
 const deckSection = document.querySelector("#deck-view");
@@ -35,6 +35,15 @@ function renderDeckView(deck){
         flipBtnEl.addEventListener("click", () => {
             showingQuestion = !showingQuestion;
             cardTitleEl.textContent = showingQuestion ? card.question : card.answer;
+
+            removeColorClasses(cardEl);
+            if (showingQuestion && colorName) {
+                cardEl.classList.add(`card_color_${colorName}`);
+                cardEl.style.backgroundColor = deck.color;
+            } else if (!showingQuestion) {
+                cardEl.classList.add("card_color_white");
+                cardEl.style.backgroundColor = "#ffffff";
+            }
         });
 
         if (colorName) {
