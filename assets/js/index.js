@@ -20,6 +20,7 @@ function showSection(section, displayType = "block") {
     section.style.display = displayType;
 }
 
+
 const mainContentEl = document.querySelector(".page__main-content");
 const pageEl = document.querySelector(".page");
 
@@ -29,6 +30,21 @@ const practiceButtonEl = deckSection.querySelector(".gallery__practice-btn");
 const confirmDialogEl = document.querySelector(".confirm-dialog");
 let currentDeck = null;
 let deckPendingDeletion = null;
+
+const newDeckForm = document.querySelector("#new-deck-form");
+const newDeckTextarea = newDeckForm.querySelector(".new-deck-view__textarea");
+const newDeckSubmitBtn = newDeckForm.querySelector(".new-deck-view__submit-btn");
+
+/*
+*(.value) gets the textare content
+* .trim() removes whitespace from the beginning and end
+* * ==="" checks whether the textare is empty
+* if it is empty, disable becomes true
+* if it contain text disable become false
+*/
+newDeckTextarea.addEventListener("input", () => {
+    newDeckSubmitBtn.disabled = newDeckTextarea.value.trim() ==="";
+});
 
 confirmDialogEl.addEventListener("close", () => {
     const deck = deckPendingDeletion;
